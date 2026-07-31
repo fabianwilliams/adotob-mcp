@@ -12,7 +12,7 @@
 
 **Protocol / SME test guide →** [SME Testing Guide](docs/SME-TESTING.md)
 
-**New to receipts? Start here →** [Receipts Onboarding Guide](docs/RECEIPTS-ONBOARDING.md) — what standing-rubric receipts are, config-complete setup, and how to emit your first one (concept + config free; live emit is request-access while the witness is hardened).
+**New to receipts? Start here →** [Receipts Onboarding Guide](docs/RECEIPTS-ONBOARDING.md) — what an agent audit-trail receipt is, a live one to read, and a two-minute path to make your own from any MCP client (public demo, no signup or token).
 
 **See it produce a receipt:**
 - Claude Desktop (hosted): [`rcpt_2026-05-16_0a96ef3d`](https://mcp.adotob.com/a2a/receipt/rcpt_2026-05-16_0a96ef3d)
