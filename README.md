@@ -12,6 +12,8 @@
 
 **Protocol / SME test guide →** [SME Testing Guide](docs/SME-TESTING.md)
 
+**New to receipts? Start here →** [Receipts Onboarding Guide](docs/RECEIPTS-ONBOARDING.md) — what standing-rubric receipts are, config-complete setup, and how to emit your first one (concept + config free; live emit is request-access while the witness is hardened).
+
 **See it produce a receipt:**
 - Claude Desktop (hosted): [`rcpt_2026-05-16_0a96ef3d`](https://mcp.adotob.com/a2a/receipt/rcpt_2026-05-16_0a96ef3d)
 - LM Studio + Qwen3.6 27B (fully local, no cloud): [`rcpt_2026-05-16_7f1fd149`](https://mcp.adotob.com/a2a/receipt/rcpt_2026-05-16_7f1fd149)
